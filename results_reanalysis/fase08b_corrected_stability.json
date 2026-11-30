@@ -1,0 +1,159 @@
+{
+  "phase": "8B_corrected_stability_and_scores",
+  "status": "complete",
+  "created_at": "2026-11-30T09:23:36.504666-03:00",
+  "note": "Todos os valores vem do ajuste Stan. Nenhum numero do amostrador proprio e usado.",
+  "primary_stan": {
+    "geometric_means_U_L": {
+      "CK_Pre": {
+        "mean": 225.551521262265,
+        "median": 223.81717823463845,
+        "q025": 175.62684497114216,
+        "q975": 285.0931918746812
+      },
+      "LDH_Pre": {
+        "mean": 203.94204083926516,
+        "median": 203.79248587208252,
+        "q025": 189.1627678520337,
+        "q975": 219.6156350670906
+      },
+      "CK_Pos": {
+        "mean": 360.02671765171755,
+        "median": 357.3502167070604,
+        "q025": 280.22766724992476,
+        "q975": 453.45328781733787
+      },
+      "LDH_Pos": {
+        "mean": 300.74917412593936,
+        "median": 300.6769552375756,
+        "q025": 279.40719206207,
+        "q975": 322.52490566061596
+      },
+      "CK_24h": {
+        "mean": 403.18682937668143,
+        "median": 400.03210244497905,
+        "q025": 310.13444906930175,
+        "q975": 512.1615346898647
+      },
+      "LDH_24h": {
+        "mean": 223.99715342449517,
+        "median": 223.80997143501816,
+        "q025": 205.6492006094228,
+        "q975": 243.5517735987539
+      }
+    },
+    "individual_scores": {
+      "all_54": {
+        "n": 54,
+        "min": 0.6971600265462575,
+        "q1": 0.9016232439150622,
+        "median": 1.2536681848091233,
+        "q3": 1.667946171970283,
+        "max": 6.105979012370642
+      },
+      "max_per_athlete": {
+        "n": 18,
+        "min": 0.8551349074544364,
+        "q1": 1.3196337127491868,
+        "median": 1.9322216760249402,
+        "q3": 2.5123738436686343,
+        "max": 6.105979012370642
+      },
+      "credible_interval_width_95": {
+        "n": 54,
+        "min": 1.4761349532499999,
+        "q1": 1.8783248563125,
+        "median": 2.1765187322499995,
+        "q3": 2.6154165423125,
+        "max": 7.997132607499999
+      },
+      "median_score_under_pure_noise": 1.2512078202765111,
+      "note_on_null_median": "The deviation score is a Mahalanobis magnitude on the Student-t scale matrix; under the fitted model with no systematic deviation its median is about 1.26. Observed scores must be read against this reference, not against zero."
+    },
+    "spearman_vs_median_MAD": {
+      "Pre": 0.3126934984520124,
+      "Pos": 0.6615067079463364,
+      "24h": 0.6099071207430341,
+      "all_54": 0.4136840099104249
+    }
+  },
+  "external_fixed_parameter_scores": {
+    "all_22": {
+      "all_athlete_times": {
+        "n": 66,
+        "min": 0.6865922960420735,
+        "q1": 1.1922675311067477,
+        "median": 1.5736175858752484,
+        "q3": 3.474609650352251,
+        "max": 18.757734627000026
+      },
+      "max_per_athlete": {
+        "n": 22,
+        "min": 2.504387692579995,
+        "q1": 3.4928841161916635,
+        "median": 3.8714898703666725,
+        "q3": 4.207384187766669,
+        "max": 18.757734627000026
+      },
+      "divergences": 0
+    },
+    "audited_20": {
+      "all_athlete_times": {
+        "n": 60,
+        "min": 0.6941099858697074,
+        "q1": 1.1610665689320694,
+        "median": 1.5801381532263323,
+        "q3": 3.45853772677082,
+        "max": 4.851934562866637
+      },
+      "max_per_athlete": {
+        "n": 20,
+        "min": 2.49950851932833,
+        "q1": 3.3961081662704213,
+        "median": 3.8615047523874972,
+        "q3": 4.075396688658335,
+        "max": 4.851934562866637
+      },
+      "divergences": 0
+    }
+  },
+  "stability": {
+    "full_cohort_share_pct": {
+      "CK": 80.69777066561466,
+      "LDH": 23.999464911897
+    },
+    "leave_one_athlete_out": {
+      "n_refits": 18,
+      "total_divergences": 0,
+      "CK": {
+        "range_min": 75.54959497723868,
+        "range_max": 82.66659333290066,
+        "max_absolute_displacement_from_full": 5.1481756883759715
+      },
+      "LDH": {
+        "range_min": 19.419613250624028,
+        "range_max": 33.76528074545876,
+        "max_absolute_displacement_from_full": 9.76581583356176
+      },
+      "CK_exceeds_LDH_in_all_refits": true
+    },
+    "athlete_level_bootstrap": {
+      "replicates": 300,
+      "total_divergences": 38,
+      "CK": {
+        "mean": 77.35336638461614,
+        "median": 78.8243044427392,
+        "q025": 47.54030179446121,
+        "q975": 91.67780198914606
+      },
+      "LDH": {
+        "mean": 24.208491639222583,
+        "median": 22.7945648112602,
+        "q025": 6.793631095596859,
+        "q975": 48.73235422013134
+      },
+      "CK_exceeds_LDH_pct_of_replicates": 99.66666666666667
+    }
+  },
+  "elapsed_seconds": 1470.312012910843
+}

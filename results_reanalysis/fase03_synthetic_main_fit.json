@@ -1,0 +1,211 @@
+{
+  "phase": "3_synthetic_main_fit",
+  "model": {
+    "n": 18,
+    "times": 3,
+    "markers": 2,
+    "family": "bivariate longitudinal hierarchical Student-t via normal-gamma scale mixture",
+    "student_df_fixed": 5.0,
+    "random_effects": "bivariate athlete intercept",
+    "fixed_effects": "unstructured time means for each marker",
+    "covariance_priors": "inverse-Wishart df=5; scale=2*0.3^2*I",
+    "fixed_effect_prior": "Normal(5.5,1.0^2) independently",
+    "sampler": "conjugate Gibbs; no HMC divergences applicable"
+  },
+  "true_parameters": {
+    "mu_Pre_CK": 5.35,
+    "mu_Pre_LDH": 5.3,
+    "mu_Pos_CK": 6.0,
+    "mu_Pos_LDH": 5.7,
+    "mu_24h_CK": 6.1,
+    "mu_24h_LDH": 5.45,
+    "sd_random_CK": 0.25,
+    "sd_random_LDH": 0.2,
+    "corr_random": 0.35,
+    "sd_resid_CK": 0.3,
+    "sd_resid_LDH": 0.2,
+    "corr_resid": 0.45
+  },
+  "posterior_summary": {
+    "mu_Pre_CK": {
+      "mean": 5.3452359381358425,
+      "sd": 0.10757630384268131,
+      "q025": 5.131153233115765,
+      "median": 5.346553772737824,
+      "q975": 5.556707915447026
+    },
+    "mu_Pre_LDH": {
+      "mean": 5.389735372553271,
+      "sd": 0.07792818761032266,
+      "q025": 5.237073423615766,
+      "median": 5.389271729442078,
+      "q975": 5.540447664581073
+    },
+    "mu_Pos_CK": {
+      "mean": 6.079329544187537,
+      "sd": 0.10587868842519813,
+      "q025": 5.8698478530976566,
+      "median": 6.078160744007958,
+      "q975": 6.2856226755912035
+    },
+    "mu_Pos_LDH": {
+      "mean": 5.855070393713237,
+      "sd": 0.07840187800192637,
+      "q025": 5.698242655704646,
+      "median": 5.855158241627336,
+      "q975": 6.007552550616408
+    },
+    "mu_24h_CK": {
+      "mean": 5.832735767792915,
+      "sd": 0.11222772575460153,
+      "q025": 5.606661861354969,
+      "median": 5.834629057891969,
+      "q975": 6.046454379389628
+    },
+    "mu_24h_LDH": {
+      "mean": 5.52056879841163,
+      "sd": 0.07934722358333901,
+      "q025": 5.3633136764316465,
+      "median": 5.520561499167675,
+      "q975": 5.676794323596968
+    },
+    "sd_random_CK": {
+      "mean": 0.18659035068646765,
+      "sd": 0.047030908560082595,
+      "q025": 0.11527263968374386,
+      "median": 0.18000126461695154,
+      "q975": 0.2963030341924209
+    },
+    "sd_random_LDH": {
+      "mean": 0.2015370620931749,
+      "sd": 0.04333243006621183,
+      "q025": 0.13027067666123376,
+      "median": 0.19706932719125878,
+      "q975": 0.29916746728268356
+    },
+    "corr_random": {
+      "mean": 0.01589241216757538,
+      "sd": 0.3019137914276236,
+      "q025": -0.567915435059597,
+      "median": 0.015005441985067747,
+      "q975": 0.5906977044235754
+    },
+    "sd_resid_CK": {
+      "mean": 0.3572086232208328,
+      "sd": 0.04722505996859559,
+      "q025": 0.274893372985748,
+      "median": 0.3545924635253115,
+      "q975": 0.4590532004510491
+    },
+    "sd_resid_LDH": {
+      "mean": 0.2229747401170031,
+      "sd": 0.029599888082918142,
+      "q025": 0.17182376404230687,
+      "median": 0.2208408308038082,
+      "q975": 0.2868865746831451
+    },
+    "corr_resid": {
+      "mean": 0.5901916823557082,
+      "sd": 0.11291029564311084,
+      "q025": 0.33841592740251925,
+      "median": 0.6020657135893611,
+      "q975": 0.7765492973710585
+    }
+  },
+  "diagnostics": {
+    "chains": 4,
+    "iterations_per_chain": 10000,
+    "burn_in": 2000,
+    "thin": 5,
+    "total_retained_draws": 6400,
+    "rhat_by_parameter": {
+      "mu_Pre_CK": 0.9999121306329701,
+      "mu_Pre_LDH": 0.999842228049935,
+      "mu_Pos_CK": 1.0012076293647276,
+      "mu_Pos_LDH": 1.0003223531825733,
+      "mu_24h_CK": 1.0006961284173015,
+      "mu_24h_LDH": 1.000484672308904,
+      "sd_random_CK": 1.0001291484953734,
+      "sd_random_LDH": 0.9999418082923935,
+      "corr_random": 0.999803908944948,
+      "sd_resid_CK": 0.9997697530968981,
+      "sd_resid_LDH": 0.9999853070459418,
+      "corr_resid": 0.9999784373701281
+    },
+    "ess_by_parameter": {
+      "mu_Pre_CK": 6116.017155754629,
+      "mu_Pre_LDH": 3741.0041336115714,
+      "mu_Pos_CK": 5759.505344978955,
+      "mu_Pos_LDH": 4184.303295936814,
+      "mu_24h_CK": 5465.235591793977,
+      "mu_24h_LDH": 4443.95864606038,
+      "sd_random_CK": 5153.955766718866,
+      "sd_random_LDH": 5088.497719143984,
+      "corr_random": 5097.146129402018,
+      "sd_resid_CK": 6342.9725550769335,
+      "sd_resid_LDH": 5560.389718592378,
+      "corr_resid": 5855.982224021945
+    },
+    "max_rhat": 1.0012076293647276,
+    "min_ess": 3741.0041336115714,
+    "all_rhat_below_1_01": true,
+    "all_ess_above_400": true
+  },
+  "prior_predictive_cohort_statistics": {
+    "mean": {
+      "q025": 4.6740976653768636,
+      "median": 5.517687529622549,
+      "q975": 6.293707917837442
+    },
+    "sd": {
+      "q025": 0.5483847114463536,
+      "median": 0.9845257436367281,
+      "q975": 1.5519216212601514
+    },
+    "min": {
+      "q025": 1.4682514228835692,
+      "median": 3.339646307652552,
+      "q975": 4.645640894306197
+    },
+    "max": {
+      "q025": 6.382443773064497,
+      "median": 7.6027418731288705,
+      "q975": 9.564964594674189
+    }
+  },
+  "posterior_predictive_checks": {
+    "mean": {
+      "observed": 5.670682795410031,
+      "posterior_replicate_q025": 5.506695512935123,
+      "posterior_replicate_median": 5.6676787503510475,
+      "posterior_replicate_q975": 5.831508428122579,
+      "upper_tail_probability": 0.4875124875124875
+    },
+    "sd": {
+      "observed": 0.49603070923748405,
+      "posterior_replicate_q025": 0.4021079788429164,
+      "posterior_replicate_median": 0.5035291487769302,
+      "posterior_replicate_q975": 0.6631820131017282,
+      "upper_tail_probability": 0.5394605394605395
+    },
+    "min": {
+      "observed": 4.352925643480178,
+      "posterior_replicate_q025": 2.779920036085732,
+      "posterior_replicate_median": 4.341158305225508,
+      "posterior_replicate_q975": 4.838827358190717,
+      "upper_tail_probability": 0.4855144855144855
+    },
+    "max": {
+      "observed": 7.653370281325211,
+      "posterior_replicate_q025": 6.55602990511326,
+      "posterior_replicate_median": 7.097196539666466,
+      "posterior_replicate_q975": 8.52240635018595,
+      "upper_tail_probability": 0.12187812187812187
+    }
+  },
+  "notes": [
+    "Synthetic data only; no real athlete measurements used.",
+    "R-hat is the classic univariate potential scale reduction factor; ESS uses initial positive autocorrelation pairs.",
+    "Posterior predictive replicates are new athletes drawn from the fitted population distribution."
+  ]
+}

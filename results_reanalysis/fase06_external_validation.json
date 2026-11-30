@@ -1,0 +1,394 @@
+{
+  "phase": "6_external_validation",
+  "status": "complete",
+  "created_at": "2026-11-29T11:57:05.796400-03:00",
+  "external_cohort": {
+    "source": "Du et al. 2026, Metabolites 16(6):370, Table S1",
+    "sha256": "fee76119acd28251827b85fc0ba4a6ac1ef13f5b0f0d6cc4692146f00042dcdd",
+    "n": 22,
+    "timepoints_used": {
+      "Pre": "T1 (60 min pre-match)",
+      "Pos": "T2 (10-15 min post)",
+      "24h": "T3 (24 h post)"
+    },
+    "markers": [
+      "CK",
+      "LDH"
+    ],
+    "missing": 0,
+    "transformation": "natural_log"
+  },
+  "A1_transportability_posterior_predictive": {
+    "description": "Own-cohort posterior used to generate replicate cohorts of the same size; external observed statistics compared to the 95% predictive intervals. No parameter estimated from the external data.",
+    "replicates": 4000,
+    "statistics_within_95": 13,
+    "total_statistics": 24,
+    "checks": {
+      "CK_Pre_mean": {
+        "observed": 5.6721315725795645,
+        "q025": 5.069198064227133,
+        "q975": 5.741791973748683,
+        "within_95": true,
+        "percentile_of_observed": 94.35
+      },
+      "CK_Pre_sd": {
+        "observed": 0.3059640351603446,
+        "q025": 0.33400678750804547,
+        "q975": 0.7953103918245462,
+        "within_95": false,
+        "percentile_of_observed": 0.8750000000000001
+      },
+      "CK_Pre_min": {
+        "observed": 5.093750200806762,
+        "q025": 3.555496910774088,
+        "q975": 4.962007994284504,
+        "within_95": false,
+        "percentile_of_observed": 99.55000000000001
+      },
+      "CK_Pre_max": {
+        "observed": 6.146115101976891,
+        "q025": 5.872051106151472,
+        "q975": 7.228483345473054,
+        "within_95": true,
+        "percentile_of_observed": 19.975
+      },
+      "LDH_Pre_mean": {
+        "observed": 5.443504977938352,
+        "q025": 5.209474047808618,
+        "q975": 5.422162592786636,
+        "within_95": false,
+        "percentile_of_observed": 99.02499999999999
+      },
+      "LDH_Pre_sd": {
+        "observed": 0.1677884637051135,
+        "q025": 0.10740818173259976,
+        "q975": 0.27092709395838493,
+        "within_95": true,
+        "percentile_of_observed": 49.325
+      },
+      "LDH_Pre_min": {
+        "observed": 4.974662633637438,
+        "q025": 4.568571335076844,
+        "q975": 5.17575548867144,
+        "within_95": true,
+        "percentile_of_observed": 45.625
+      },
+      "LDH_Pre_max": {
+        "observed": 5.69910488510509,
+        "q025": 5.45796950735254,
+        "q975": 6.016291696929122,
+        "within_95": true,
+        "percentile_of_observed": 65.77499999999999
+      },
+      "CK_Pos_mean": {
+        "observed": 6.377169120085719,
+        "q025": 5.548186042922314,
+        "q975": 6.20816802417829,
+        "within_95": false,
+        "percentile_of_observed": 99.775
+      },
+      "CK_Pos_sd": {
+        "observed": 0.2477651588922461,
+        "q025": 0.3286623358035777,
+        "q975": 0.7917107058801333,
+        "within_95": false,
+        "percentile_of_observed": 0.125
+      },
+      "CK_Pos_min": {
+        "observed": 5.799698531486028,
+        "q025": 4.016490279469974,
+        "q975": 5.435592418482528,
+        "within_95": false,
+        "percentile_of_observed": 100.0
+      },
+      "CK_Pos_max": {
+        "observed": 6.799067010268672,
+        "q025": 6.330189945671704,
+        "q975": 7.6662775164574715,
+        "within_95": true,
+        "percentile_of_observed": 43.5
+      },
+      "LDH_Pos_mean": {
+        "observed": 5.762062002822521,
+        "q025": 5.601906477237664,
+        "q975": 5.808871914955762,
+        "within_95": true,
+        "percentile_of_observed": 86.25
+      },
+      "LDH_Pos_sd": {
+        "observed": 0.16383053954438362,
+        "q025": 0.10538023688399677,
+        "q975": 0.2716776240596603,
+        "within_95": true,
+        "percentile_of_observed": 45.324999999999996
+      },
+      "LDH_Pos_min": {
+        "observed": 5.407171771460119,
+        "q025": 4.980611707863539,
+        "q975": 5.561765477658524,
+        "within_95": true,
+        "percentile_of_observed": 60.699999999999996
+      },
+      "LDH_Pos_max": {
+        "observed": 6.015181073725298,
+        "q025": 5.84859357151994,
+        "q975": 6.462705161348073,
+        "within_95": true,
+        "percentile_of_observed": 45.15
+      },
+      "CK_24h_mean": {
+        "observed": 6.396516266447631,
+        "q025": 5.655030693881167,
+        "q975": 6.316260732058459,
+        "within_95": false,
+        "percentile_of_observed": 99.075
+      },
+      "CK_24h_sd": {
+        "observed": 0.7535048743140103,
+        "q025": 0.33446092828321256,
+        "q975": 0.7927407019691752,
+        "within_95": true,
+        "percentile_of_observed": 96.05
+      },
+      "CK_24h_min": {
+        "observed": 3.8308129500026027,
+        "q025": 4.151457008266397,
+        "q975": 5.549938602662705,
+        "within_95": false,
+        "percentile_of_observed": 0.7250000000000001
+      },
+      "CK_24h_max": {
+        "observed": 6.923234849830523,
+        "q025": 6.439764916273597,
+        "q975": 7.7531328805072315,
+        "within_95": true,
+        "percentile_of_observed": 43.974999999999994
+      },
+      "LDH_24h_mean": {
+        "observed": 5.918634400313504,
+        "q025": 5.301281703358056,
+        "q975": 5.5191452662442115,
+        "within_95": false,
+        "percentile_of_observed": 100.0
+      },
+      "LDH_24h_sd": {
+        "observed": 0.15111895911314996,
+        "q025": 0.10703189501490278,
+        "q975": 0.2673219247986754,
+        "within_95": true,
+        "percentile_of_observed": 31.900000000000002
+      },
+      "LDH_24h_min": {
+        "observed": 5.589119566336061,
+        "q025": 4.688044578434299,
+        "q975": 5.273385738220982,
+        "within_95": false,
+        "percentile_of_observed": 100.0
+      },
+      "LDH_24h_max": {
+        "observed": 6.161840032883536,
+        "q025": 5.547929279804029,
+        "q975": 6.149450763106884,
+        "within_95": false,
+        "percentile_of_observed": 97.75
+      }
+    }
+  },
+  "A2_external_scores_fixed_population": {
+    "description": "Deviation scores for external athletes with mu, Sigma_u and Sigma_e fixed at the own-cohort posterior means; only individual intercepts inferred. No population parameter re-estimated.",
+    "divergences": 0,
+    "all_66_athlete_times": {
+      "n": 66,
+      "min": 0.6891241877442812,
+      "q1": 1.1899869717480884,
+      "median": 1.5788893779812534,
+      "q3": 3.4753740034451006,
+      "max": 18.711616132333397,
+      "mean": 2.584394410510198
+    },
+    "maximum_per_athlete": {
+      "n": 22,
+      "min": 2.4966595488816634,
+      "q1": 3.493479280985413,
+      "median": 3.8705833200583313,
+      "q3": 4.1990559307062325,
+      "max": 18.711616132333397,
+      "mean": 4.876406168274923
+    },
+    "own_cohort_reference_all_54": {
+      "n": 54,
+      "min": 0.6962505030965034,
+      "q1": 0.8994526454606675,
+      "median": 1.2515365810233163,
+      "q3": 1.6712518383061419,
+      "max": 6.074349558418729,
+      "mean": 1.4908515746120172
+    },
+    "caveat": "Population parameters fixed at posterior means; their uncertainty is not propagated here.",
+    "no_individual_values_saved": true
+  },
+  "B_independent_refit_sensitivity": {
+    "description": "Declared sensitivity, not the principal evaluation: the external cohort refitted from scratch with the same specification, to test whether the variance partition replicates.",
+    "divergences": 0,
+    "max_rhat": 1.002042431416748,
+    "posterior_population": {
+      "mu_Pre_CK": {
+        "mean": 5.683205660125001,
+        "sd": 0.061140661636766354,
+        "q025": 5.5615401575,
+        "median": 5.6836953999999995,
+        "q975": 5.8042052625
+      },
+      "mu_Pre_LDH": {
+        "mean": 5.445141066806251,
+        "sd": 0.03712069140130524,
+        "q025": 5.37172546,
+        "median": 5.4453572,
+        "q975": 5.5172924025
+      },
+      "mu_Pos_CK": {
+        "mean": 6.37345219026875,
+        "sd": 0.05943778926252151,
+        "q025": 6.2556914375,
+        "median": 6.3734255,
+        "q975": 6.493951977499999
+      },
+      "mu_Pos_LDH": {
+        "mean": 5.7588804658875,
+        "sd": 0.03709212884235923,
+        "q025": 5.685247362499999,
+        "median": 5.75945875,
+        "q975": 5.832080815
+      },
+      "mu_24h_CK": {
+        "mean": 6.64062662905625,
+        "sd": 0.05985725116552622,
+        "q025": 6.5201906025000005,
+        "median": 6.6402485,
+        "q975": 6.7609672825
+      },
+      "mu_24h_LDH": {
+        "mean": 5.917356519275001,
+        "sd": 0.036927471005747246,
+        "q025": 5.84439302,
+        "median": 5.9177754,
+        "q975": 5.9897490225
+      },
+      "scale_random_CK": {
+        "mean": 0.247154306685625,
+        "sd": 0.04684170177205442,
+        "q025": 0.17164850025,
+        "median": 0.241572385,
+        "q975": 0.35359479424999996
+      },
+      "scale_resid_CK": {
+        "mean": 0.1151210637943125,
+        "sd": 0.019651284716019887,
+        "q025": 0.083394879675,
+        "median": 0.112983055,
+        "q975": 0.16019659425
+      },
+      "scale_random_LDH": {
+        "mean": 0.16608205420949998,
+        "sd": 0.028766897045084273,
+        "q025": 0.12064144874999999,
+        "median": 0.16221101999999998,
+        "q975": 0.23248123599999998
+      },
+      "scale_resid_LDH": {
+        "mean": 0.03828655893050001,
+        "sd": 0.005186454638536928,
+        "q025": 0.029361454925,
+        "median": 0.037869485999999994,
+        "q975": 0.04951736389999999
+      },
+      "corr_random": {
+        "mean": 0.037753532188848665,
+        "sd": 0.22616405068647685,
+        "q025": -0.40632516875,
+        "median": 0.040479694,
+        "q975": 0.47648751474999995
+      },
+      "corr_resid": {
+        "mean": 0.11090562433261325,
+        "sd": 0.16400933342345467,
+        "q025": -0.22021300449999998,
+        "median": 0.115486805,
+        "q975": 0.418838918
+      }
+    },
+    "posterior_geometric_mean_U_L": {
+      "CK_Pre": {
+        "mean": 294.4396311459936,
+        "sd": 18.01244000807683,
+        "q025": 260.22331273220294,
+        "median": 294.0339979682392,
+        "q975": 331.6914809218726
+      },
+      "LDH_Pre": {
+        "mean": 231.78952984261028,
+        "sd": 8.603046331294452,
+        "q025": 215.23392501834363,
+        "median": 231.68002103721534,
+        "q975": 248.96004022359796
+      },
+      "CK_Pos": {
+        "mean": 587.1143692590655,
+        "sd": 34.966270501651806,
+        "q025": 520.9694680975136,
+        "median": 586.0619495965295,
+        "q975": 661.1309819617417
+      },
+      "LDH_Pos": {
+        "mean": 317.2113107983122,
+        "sd": 11.765851452417037,
+        "q025": 294.49068199383004,
+        "median": 317.17661061123465,
+        "q975": 341.0676398688691
+      },
+      "CK_24h": {
+        "mean": 766.947876277543,
+        "sd": 45.987808460000906,
+        "q025": 678.7077364253414,
+        "median": 765.2851427516788,
+        "q975": 863.4770187611343
+      },
+      "LDH_24h": {
+        "mean": 371.681739362235,
+        "sd": 13.720168144914634,
+        "q025": 345.2928922922655,
+        "median": 371.5841676024325,
+        "q975": 399.31437842610865
+      }
+    },
+    "between_athlete_share_pct": {
+      "CK": {
+        "mean": 72.17656993230051,
+        "sd": 10.228375433755547,
+        "q025": 49.09546175749963,
+        "median": 73.54331490229978,
+        "q975": 88.29655750578583
+      },
+      "LDH": {
+        "mean": 91.19634840288415,
+        "sd": 3.4829697503917454,
+        "q025": 83.07771692655878,
+        "median": 91.77068177026061,
+        "q975": 96.37191419174454
+      }
+    },
+    "own_cohort_share_pct": {
+      "CK": 80.7,
+      "LDH": 24.9
+    },
+    "ck_exceeds_ldh_in_pct_of_draws": 1.4125
+  },
+  "notes": [
+    "Principal evaluation applies the own-cohort model without re-estimation (plan section 11).",
+    "The independent refit is reported as a clearly identified sensitivity.",
+    "Elite male cohort versus amateur male cohort: population differs; transport is analytical, not physiological equivalence.",
+    "No injury outcome in either cohort.",
+    "No individual identifiers, measurements or scores saved."
+  ],
+  "elapsed_seconds": 32.500855922698975
+}

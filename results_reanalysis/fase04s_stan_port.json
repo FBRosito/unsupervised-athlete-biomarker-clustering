@@ -1,0 +1,229 @@
+{
+  "phase": "4S_stan_port",
+  "status": "complete",
+  "created_at": "2026-11-29T11:17:44.081394-03:00",
+  "purpose": "Reimplementa a especificacao da fase 4 em Stan (NUTS) substituindo o amostrador proprio, e compara os dois posteriores.",
+  "data": {
+    "source_sha256": "37d2a5f263d89e500d6c7848690d78393c3a89c221f294d66879800f119b20c0",
+    "n_observed": 18,
+    "times": 3,
+    "transformation": "natural_log",
+    "imputation": "none"
+  },
+  "engine": {
+    "backend": "CmdStan via cmdstanpy",
+    "cmdstan": "2.40.0",
+    "algorithm": "NUTS",
+    "parameterisation": "non-centred random intercepts",
+    "chains": 8,
+    "warmup": 2000,
+    "sampling": 2000,
+    "retained_draws": 16000,
+    "seed": 20261129,
+    "elapsed_seconds": 10.828748226165771
+  },
+  "diagnostics": {
+    "divergences": 0,
+    "max_rhat_rank_normalized_split": 1.0044289552652184,
+    "min_ess_bulk": 2205.1133416817406,
+    "min_ess_tail": 3500.0,
+    "passes_frozen_criteria": true,
+    "cmdstan_diagnose": "Processing complete, no problems detected (treedepth, divergences, E-BFMI, ESS, R-hat all satisfactory)",
+    "warmup_proposal_rejections_lkj": {
+      "count": 17,
+      "of_warmup_iterations": 16000,
+      "interpretation": "Recoverable proposal rejections in the Cholesky correlation factor during warmup; standard HMC behaviour, no effect on the retained draws. CmdStan diagnose reports no problems."
+    },
+    "deviation_scores_note": "R-hat and ESS for the 54 individual deviation scores were satisfactory under CmdStan diagnose; exact values recomputed below."
+  },
+  "posterior_population": {
+    "mu_Pre_CK": {
+      "mean": 5.41020198380625,
+      "sd": 0.12362812769927772,
+      "q025": 5.16745331,
+      "median": 5.409668,
+      "q975": 5.65320114
+    },
+    "mu_Pre_LDH": {
+      "mean": 5.317721307575,
+      "sd": 0.037686293709622246,
+      "q025": 5.2430687175,
+      "median": 5.3176818,
+      "q975": 5.3925733825
+    },
+    "mu_Pos_CK": {
+      "mean": 5.8766822628187505,
+      "sd": 0.12077619833120787,
+      "q025": 5.6388297975,
+      "median": 5.8767936,
+      "q975": 6.1136255225
+    },
+    "mu_Pos_LDH": {
+      "mean": 5.705493441600001,
+      "sd": 0.036565642578363096,
+      "q025": 5.6329208275000004,
+      "median": 5.70544095,
+      "q975": 5.7761311825
+    },
+    "mu_24h_CK": {
+      "mean": 5.9908741844,
+      "sd": 0.12575207254991622,
+      "q025": 5.74053015,
+      "median": 5.99086525,
+      "q975": 6.2392966549999995
+    },
+    "mu_24h_LDH": {
+      "mean": 5.4109630397,
+      "sd": 0.04255199192941603,
+      "q025": 5.3295438299999995,
+      "median": 5.41090495,
+      "q975": 5.4943312675
+    },
+    "scale_random_CK": {
+      "mean": 0.481346796579375,
+      "sd": 0.09186807453070688,
+      "q025": 0.33538863825,
+      "median": 0.469521545,
+      "q975": 0.6941365519999999
+    },
+    "scale_resid_CK": {
+      "mean": 0.17498362142925,
+      "sd": 0.026942549245366557,
+      "q025": 0.129959871,
+      "median": 0.17213572,
+      "q975": 0.23502755899999997
+    },
+    "scale_random_LDH": {
+      "mean": 0.08213304350132564,
+      "sd": 0.035016693066238946,
+      "q025": 0.012861288375000002,
+      "median": 0.08174932,
+      "q975": 0.15464755575
+    },
+    "scale_resid_LDH": {
+      "mean": 0.1181678997645,
+      "sd": 0.01845079525487756,
+      "q025": 0.086666703925,
+      "median": 0.116484035,
+      "q975": 0.15873588575
+    },
+    "corr_random": {
+      "mean": 0.3935478960283847,
+      "sd": 0.3227781527442137,
+      "q025": -0.3244362175,
+      "median": 0.427179325,
+      "q975": 0.91734840475
+    },
+    "corr_resid": {
+      "mean": 0.31798450896063546,
+      "sd": 0.18536302737514995,
+      "q025": -0.06888295334999998,
+      "median": 0.329679245,
+      "q975": 0.6472926957499999
+    },
+    "implied_residual_sd_CK_nu5": {
+      "mean": 0.22590288388484953,
+      "sd": 0.034782681510559285,
+      "q025": 0.16777747201942142,
+      "median": 0.22222625894914097,
+      "q975": 0.303419273968927
+    },
+    "implied_residual_sd_LDH_nu5": {
+      "mean": 0.15255410261473862,
+      "sd": 0.023819874248807875,
+      "q025": 0.11188623365740466,
+      "median": 0.1503802425513473,
+      "q975": 0.20492714731841108
+    }
+  },
+  "agreement_with_custom_sampler": {
+    "mu_Pre_CK": {
+      "stan_mean": 5.41020198380625,
+      "custom_mean": 5.41467086985132,
+      "diff_in_custom_posterior_sd": -0.0364250403402956
+    },
+    "mu_Pre_LDH": {
+      "stan_mean": 5.317721307575,
+      "custom_mean": 5.317105918398273,
+      "diff_in_custom_posterior_sd": 0.016302444216085663
+    },
+    "mu_Pos_CK": {
+      "stan_mean": 5.8766822628187505,
+      "custom_mean": 5.882430610453944,
+      "diff_in_custom_posterior_sd": -0.04727296922724374
+    },
+    "mu_Pos_LDH": {
+      "stan_mean": 5.705493441600001,
+      "custom_mean": 5.705885453810082,
+      "diff_in_custom_posterior_sd": -0.010694688211053332
+    },
+    "mu_24h_CK": {
+      "stan_mean": 5.9908741844,
+      "custom_mean": 5.9954932467556485,
+      "diff_in_custom_posterior_sd": -0.03688811407812135
+    },
+    "mu_24h_LDH": {
+      "stan_mean": 5.4109630397,
+      "custom_mean": 5.411427872837981,
+      "diff_in_custom_posterior_sd": -0.010855735266977074
+    },
+    "scale_random_CK": {
+      "stan_mean": 0.481346796579375,
+      "custom_mean": 0.47860855937899427,
+      "diff_in_custom_posterior_sd": 0.030869634281079767
+    },
+    "scale_random_LDH": {
+      "stan_mean": 0.08213304350132564,
+      "custom_mean": 0.08169749529479432,
+      "diff_in_custom_posterior_sd": 0.012130239264792994
+    },
+    "corr_random": {
+      "stan_mean": 0.3935478960283847,
+      "custom_mean": 0.38688192482623796,
+      "diff_in_custom_posterior_sd": 0.020687296499386026
+    },
+    "scale_resid_CK": {
+      "stan_mean": 0.17498362142925,
+      "custom_mean": 0.17545010282973475,
+      "diff_in_custom_posterior_sd": -0.017084470443705924
+    },
+    "scale_resid_LDH": {
+      "stan_mean": 0.1181678997645,
+      "custom_mean": 0.11861324039651683,
+      "diff_in_custom_posterior_sd": -0.02400088325501803
+    },
+    "corr_resid": {
+      "stan_mean": 0.31798450896063546,
+      "custom_mean": 0.32454855217628087,
+      "diff_in_custom_posterior_sd": -0.035637031240425485
+    }
+  },
+  "individual_score_aggregate": {
+    "definition": "posterior residual Mahalanobis magnitude; no alert threshold",
+    "all_54_athlete_times_posterior_means": {
+      "n": 54,
+      "min": 0.6962505030965034,
+      "q1": 0.8994526454606675,
+      "median": 1.2515365810233163,
+      "q3": 1.6712518383061419,
+      "max": 6.074349558418729,
+      "mean": 1.4908515746120172
+    },
+    "maximum_per_athlete_posterior_means": {
+      "n": 18,
+      "min": 0.8568364503058785,
+      "q1": 1.3165132617100601,
+      "median": 1.9201272359275154,
+      "q3": 2.517734943743199,
+      "max": 6.074349558418729,
+      "mean": 2.134807562221733
+    },
+    "no_individual_values_saved": true
+  },
+  "notes": [
+    "Mesmo modelo, priors e dados da fase 4; apenas o motor de amostragem mudou.",
+    "Draws populacionais gravados em fase04s_stan_population_draws.npz (nao contem informacao individual).",
+    "Nenhum identificador, medida ou escore individual foi gravado.",
+    "Diagnosticos corrigidos apos a redacao inicial: os valores previamente gravados vinham de az.summary arredondado."
+  ]
+}

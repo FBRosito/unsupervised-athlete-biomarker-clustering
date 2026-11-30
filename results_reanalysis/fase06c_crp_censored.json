@@ -1,0 +1,195 @@
+{
+  "phase": "6C_crp_censored_sensitivity",
+  "status": "complete",
+  "created_at": "2026-11-29T19:20:23.919054-03:00",
+  "data_source_sha256": "37d2a5f263d89e500d6c7848690d78393c3a89c221f294d66879800f119b20c0",
+  "loq": {
+    "value_mg_L": 0.05,
+    "provenance": "confirmed by the author against the laboratory reports",
+    "independent_data_support": {
+      "n_at_floor_by_timepoint": [
+        10,
+        8,
+        1
+      ],
+      "n_athletes": 18,
+      "no_value_below_floor": true,
+      "pattern": "10/18 at the floor pre-match, 8/18 post-match, 1/18 at 24 h - consistent with a detection limit plus a genuine post-match inflammatory rise, not with a coincidence"
+    },
+    "note": "The \"<\" notation is not preserved in the CSV; below-LOQ results were entered as the floor value itself."
+  },
+  "role": "Sensitivity analysis only (plan section 5). CRP is not part of the primary muscle panel.",
+  "with_censoring": {
+    "posterior": {
+      "mu_Pre": {
+        "mean": -2.036646663361473,
+        "sd": 0.5401712321422784,
+        "q025": -3.1208154525,
+        "median": -2.02495405,
+        "q975": -1.0056225825000003
+      },
+      "mu_Pos": {
+        "mean": -1.5618500451072064,
+        "sd": 0.5098997876629259,
+        "q025": -2.5922635725,
+        "median": -1.5574779,
+        "q975": -0.5887794365000002
+      },
+      "mu_24h": {
+        "mean": 0.30365605127777956,
+        "sd": 0.4849931972023919,
+        "q025": -0.6553707762500001,
+        "median": 0.304030695,
+        "q975": 1.2721045574999998
+      },
+      "scale_random": {
+        "mean": 1.5083219756456252,
+        "sd": 0.34306402060671204,
+        "q025": 0.895116292,
+        "median": 1.4858677,
+        "q975": 2.2426314075
+      },
+      "scale_resid": {
+        "mean": 1.287149053214375,
+        "sd": 0.22143931462056854,
+        "q025": 0.9232458135,
+        "median": 1.2641755,
+        "q975": 1.78758814
+      },
+      "implied_resid_sd": {
+        "mean": 1.6617022825674999,
+        "sd": 0.2858769261746523,
+        "q025": 1.191905225,
+        "median": 1.6320436,
+        "q975": 2.3077664
+      }
+    },
+    "between_share_pct": {
+      "mean": 45.14941442745,
+      "sd": 13.7459970035063,
+      "q025": 17.157647325,
+      "median": 45.4358445,
+      "q975": 70.54588635
+    },
+    "geometric_mean": {
+      "Pre_mg_L": {
+        "mean": 0.1506058793658385,
+        "sd": 0.08617929945140529,
+        "q025": 0.044121175223874064,
+        "median": 0.1319999084510724,
+        "q975": 0.3658168134202304
+      },
+      "Pos_mg_L": {
+        "mean": 0.23850760303569854,
+        "sd": 0.1280790271550045,
+        "q025": 0.07485042027823442,
+        "median": 0.2106667243140983,
+        "q975": 0.5550042906364039
+      },
+      "24h_mg_L": {
+        "mean": 1.524432082530899,
+        "sd": 0.793154222759374,
+        "q025": 0.5192495030185763,
+        "median": 1.355310657850116,
+        "q975": 3.568354482438728
+      }
+    },
+    "divergences": 0,
+    "max_rhat": 1.000900830400877,
+    "min_ess": 6265.762269880805
+  },
+  "without_censoring_incorrect": {
+    "posterior": {
+      "mu_Pre": {
+        "mean": -1.442602504999375,
+        "sd": 0.36600067734440767,
+        "q025": -2.156539215,
+        "median": -1.4431548,
+        "q975": -0.7138258785
+      },
+      "mu_Pos": {
+        "mean": -1.16388838858213,
+        "sd": 0.3608445674885742,
+        "q025": -1.8686138575,
+        "median": -1.16409375,
+        "q975": -0.4434188145000002
+      },
+      "mu_24h": {
+        "mean": 0.33993419030150607,
+        "sd": 0.3681884464465803,
+        "q025": -0.38467497725,
+        "median": 0.339879625,
+        "q975": 1.06676473
+      },
+      "scale_random": {
+        "mean": 1.181937978146875,
+        "sd": 0.24959688468468966,
+        "q025": 0.7568989545,
+        "median": 1.1595135,
+        "q975": 1.7349056174999995
+      },
+      "scale_resid": {
+        "mean": 0.87203859201,
+        "sd": 0.1253629735632707,
+        "q025": 0.6591330805,
+        "median": 0.8601703949999999,
+        "q975": 1.1489818399999998
+      },
+      "implied_resid_sd": {
+        "mean": 1.125796981083125,
+        "sd": 0.16184290248146932,
+        "q025": 0.85093714275,
+        "median": 1.11047525,
+        "q975": 1.4833291325
+      }
+    },
+    "between_share_pct": {
+      "mean": 51.783834744474994,
+      "sd": 12.875582807358873,
+      "q025": 25.329380475,
+      "median": 52.4094315,
+      "q975": 75.30224245
+    },
+    "geometric_mean": {
+      "Pre_mg_L": {
+        "mean": 0.2527648795595557,
+        "sd": 0.09670141783244945,
+        "q025": 0.11572492805579887,
+        "median": 0.2361814768889662,
+        "q975": 0.48976682010774797
+      },
+      "Pos_mg_L": {
+        "mean": 0.333432932504209,
+        "sd": 0.12611776014000226,
+        "q025": 0.15433744823492127,
+        "median": 0.3122054701196019,
+        "q975": 0.6418383424799584
+      },
+      "24h_mg_L": {
+        "mean": 1.5040758726699597,
+        "sd": 0.5816724111952057,
+        "q025": 0.6806718344849998,
+        "median": 1.404778484026878,
+        "q975": 2.9059627041800122
+      }
+    },
+    "divergences": 0,
+    "max_rhat": 1.0014040248823108,
+    "min_ess": 4445.276913060577
+  },
+  "effect_of_ignoring_censoring": {
+    "between_share_pct_with": 45.14941442745,
+    "between_share_pct_without": 51.783834744474994,
+    "difference_pp": 6.634420317024997,
+    "residual_scale_with": 1.287149053214375,
+    "residual_scale_without": 0.87203859201,
+    "interpretation": "Treating floor readings as measured concentrations understates residual variability and distorts the variance partition. This is the same mechanism that produced the CRP artefact in the earlier manuscript, where 13 of 14 flagged athletes were floor-censored or missing."
+  },
+  "notes": [
+    "Left-censored Student-t likelihood at the assay quantification limit.",
+    "Univariate: CRP alone, as a sensitivity analysis; not combined with the primary panel.",
+    "Four athletes with no CRP data excluded, the same four excluded from the muscle panel.",
+    "No identifiers, individual measurements or individual scores saved."
+  ],
+  "elapsed_seconds": 5.4971301555633545
+}

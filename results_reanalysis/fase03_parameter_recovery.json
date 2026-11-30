@@ -1,0 +1,150 @@
+{
+  "phase": "3_parameter_recovery",
+  "design": {
+    "independent_datasets": 40,
+    "n_athletes_per_dataset": 18,
+    "times": 3,
+    "chains_per_dataset": 2,
+    "iterations_per_chain": 3000,
+    "burn_in": 1000,
+    "thin": 5,
+    "retained_draws_per_dataset": 800,
+    "interval": "equal-tail 95% posterior"
+  },
+  "parameters": {
+    "mu_Pre_CK": {
+      "true": 5.35,
+      "mean_posterior_mean": 5.330563434692207,
+      "bias": -0.01943656530779172,
+      "median_bias": -0.013891272760055084,
+      "rmse": 0.12065443048746119,
+      "coverage_95": 0.875,
+      "n_covered": 35,
+      "mean_interval_width": 0.40001704037623165
+    },
+    "mu_Pre_LDH": {
+      "true": 5.3,
+      "mean_posterior_mean": 5.295231468799331,
+      "bias": -0.004768531200669379,
+      "median_bias": -0.01790328926938889,
+      "rmse": 0.0674474448661154,
+      "coverage_95": 1.0,
+      "n_covered": 40,
+      "mean_interval_width": 0.300953186392802
+    },
+    "mu_Pos_CK": {
+      "true": 6.0,
+      "mean_posterior_mean": 5.978657792556074,
+      "bias": -0.021342207443925655,
+      "median_bias": -0.03156949809002185,
+      "rmse": 0.11007751890335805,
+      "coverage_95": 0.925,
+      "n_covered": 37,
+      "mean_interval_width": 0.3965149088732988
+    },
+    "mu_Pos_LDH": {
+      "true": 5.7,
+      "mean_posterior_mean": 5.68848634203894,
+      "bias": -0.011513657961059787,
+      "median_bias": -0.013550726742198815,
+      "rmse": 0.06890947538218353,
+      "coverage_95": 1.0,
+      "n_covered": 40,
+      "mean_interval_width": 0.29531846999180944
+    },
+    "mu_24h_CK": {
+      "true": 6.1,
+      "mean_posterior_mean": 6.097235112943038,
+      "bias": -0.002764887056960874,
+      "median_bias": 0.011752184129572907,
+      "rmse": 0.09511436750715623,
+      "coverage_95": 0.95,
+      "n_covered": 38,
+      "mean_interval_width": 0.39787935680185
+    },
+    "mu_24h_LDH": {
+      "true": 5.45,
+      "mean_posterior_mean": 5.450230800361498,
+      "bias": 0.00023080036149807358,
+      "median_bias": -0.003296335336619105,
+      "rmse": 0.08415474517088531,
+      "coverage_95": 0.95,
+      "n_covered": 38,
+      "mean_interval_width": 0.30208380775906696
+    },
+    "sd_random_CK": {
+      "true": 0.25,
+      "mean_posterior_mean": 0.2391855270063258,
+      "bias": -0.010814472993674185,
+      "median_bias": -0.009922139395021165,
+      "rmse": 0.0384107092873472,
+      "coverage_95": 0.975,
+      "n_covered": 39,
+      "mean_interval_width": 0.22297833374054782
+    },
+    "sd_random_LDH": {
+      "true": 0.2,
+      "mean_posterior_mean": 0.20671505648975486,
+      "bias": 0.006715056489754861,
+      "median_bias": 0.007193521161401414,
+      "rmse": 0.027844820764923332,
+      "coverage_95": 0.975,
+      "n_covered": 39,
+      "mean_interval_width": 0.1685767863132281
+    },
+    "corr_random": {
+      "true": 0.35,
+      "mean_posterior_mean": 0.1844646679592145,
+      "bias": -0.16553533204078544,
+      "median_bias": -0.15670967219367243,
+      "rmse": 0.24973776866226655,
+      "coverage_95": 0.975,
+      "n_covered": 39,
+      "mean_interval_width": 1.045660693179125
+    },
+    "sd_resid_CK": {
+      "true": 0.3,
+      "mean_posterior_mean": 0.30045340099586576,
+      "bias": 0.0004534009958657735,
+      "median_bias": -6.473854421423786e-05,
+      "rmse": 0.041032247973786774,
+      "coverage_95": 0.95,
+      "n_covered": 38,
+      "mean_interval_width": 0.16133053450365703
+    },
+    "sd_resid_LDH": {
+      "true": 0.2,
+      "mean_posterior_mean": 0.20556022464841836,
+      "bias": 0.005560224648418365,
+      "median_bias": 0.004422097080389931,
+      "rmse": 0.023387355532554898,
+      "coverage_95": 0.975,
+      "n_covered": 39,
+      "mean_interval_width": 0.10885271460539658
+    },
+    "corr_resid": {
+      "true": 0.45,
+      "mean_posterior_mean": 0.419364280914108,
+      "bias": -0.030635719085892,
+      "median_bias": -0.035139310354179526,
+      "rmse": 0.13021781953363684,
+      "coverage_95": 0.975,
+      "n_covered": 39,
+      "mean_interval_width": 0.5545718113564566
+    }
+  },
+  "overall": {
+    "min_coverage": 0.875,
+    "max_coverage": 1.0,
+    "median_coverage": 0.975,
+    "all_coverage_at_least_0_80": true,
+    "max_absolute_bias": 0.16553533204078544,
+    "max_rhat_across_all_fits": 1.0216792184597492,
+    "fits_with_max_rhat_below_1_01": 36,
+    "fits_with_max_rhat_below_1_05": 40
+  },
+  "notes": [
+    "Coverage is Monte Carlo uncertainty across only 40 synthetic datasets, not an exact guarantee.",
+    "All datasets and fits are synthetic; no real athlete data used."
+  ]
+}

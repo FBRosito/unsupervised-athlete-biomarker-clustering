@@ -1,0 +1,79 @@
+{
+  "phase": "2_historical_score_reproduction",
+  "method": {
+    "CK_reference_lower_upper": [
+      83,
+      1492
+    ],
+    "log_mu": 5.863356694280152,
+    "log_sd": 0.7369980033079356,
+    "attention_cutoff_z": 1.644853626951472,
+    "CK_at_attention_cutoff": 1182.7653978091005,
+    "rule": "maximum CK, one-sided positive z, no re-estimation"
+  },
+  "own_cohort": {
+    "all_22_median_imputed_as_historical": {
+      "n": 22,
+      "mean": 0.4221283467969382,
+      "median": 0.36346067967712853,
+      "max": 1.2574532591325596,
+      "n_above_cutoff": 0,
+      "n_zero": 4
+    },
+    "observed_18_no_imputation": {
+      "n": 18,
+      "mean": 0.43516560615689603,
+      "median": 0.36346067967712853,
+      "max": 1.2574532591325596,
+      "n_above_cutoff": 0,
+      "n_zero": 4
+    },
+    "historical_exact_reproduction": {
+      "primary_mean": true,
+      "primary_n_above": true,
+      "full_mean": true,
+      "full_n_above": true,
+      "floor_fraction": true,
+      "bootstrap_fraction_at_least_one": true
+    },
+    "historical_full_ck_crp_diagnostic_only": {
+      "mean": 4.60093359873196,
+      "n_above_cutoff": 14,
+      "note": "Reproduced exactly; not used as evidence because of CRP instability and median imputation."
+    },
+    "historical_reference_uncertainty": {
+      "n_draws": 20000,
+      "seed": 42,
+      "median_n_above": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "fraction_at_least_one": 0.02405
+    }
+  },
+  "external_cohort": {
+    "historical_all_T0_T4": {
+      "n": 22,
+      "mean": 1.0397869188773843,
+      "median": 1.1154271348904028,
+      "max": 1.4381018005384314,
+      "n_above_cutoff": 0,
+      "n_zero": 0
+    },
+    "aligned_T1_T2_T3": {
+      "n": 22,
+      "mean": 1.0397869188773843,
+      "median": 1.1154271348904028,
+      "max": 1.4381018005384314,
+      "n_above_cutoff": 0,
+      "n_zero": 0
+    },
+    "all5_vs_aligned": {
+      "n_identical_scores": 22,
+      "max_absolute_score_difference": 0.0
+    },
+    "note": "The historical external score used five times versus three in the own cohort. The aligned calculation removes that asymmetry without re-estimating any reference parameter."
+  },
+  "provenance_note": "The original scripts and results_v2 JSON were not executed or overwritten. Calculations were independent aggregate-only reproductions."
+}

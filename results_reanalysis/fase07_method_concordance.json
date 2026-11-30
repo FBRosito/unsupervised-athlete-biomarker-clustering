@@ -1,0 +1,28 @@
+{
+  "phase": "7_method_concordance",
+  "n_athletes": 18,
+  "window": "24 h post-match",
+  "definitions": {
+    "Literature-anchored CK score": "one-sided log-normal z of each athlete maximum CK against the published sport-specific reference interval (83-1492 U/L); no parameter estimated from the cohort",
+    "Robust median/MAD": "RMS of leave-one-out median/MAD z-scores on raw CK and LDH at 24 h; reference derived from the cohort itself, excluding the athlete being scored",
+    "Hierarchical model": "posterior mean Mahalanobis magnitude of the bivariate residual at 24 h, after removing the athlete-specific intercept and the population match trajectory"
+  },
+  "pairwise": {
+    "Literature-anchored CK score vs Robust median/MAD": {
+      "spearman": 0.04462968406997669,
+      "top3_overlap_of_3": 1,
+      "same_highest_athlete": false
+    },
+    "Literature-anchored CK score vs Hierarchical model": {
+      "spearman": 0.12454795554412097,
+      "top3_overlap_of_3": 1,
+      "same_highest_athlete": false
+    },
+    "Robust median/MAD vs Hierarchical model": {
+      "spearman": 0.5995872033023736,
+      "top3_overlap_of_3": 2,
+      "same_highest_athlete": true
+    }
+  },
+  "interpretation": "The three methods answer different questions and agree only moderately. The literature-anchored score measures distance from an external population interval; the robust comparator measures atypicality relative to the present squad; the hierarchical model measures departure from the athlete own expected trajectory. Disagreement is therefore expected and is not evidence that any one of them is wrong. No method was treated as a reference standard, and no superiority was established."
+}

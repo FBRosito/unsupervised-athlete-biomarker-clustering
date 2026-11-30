@@ -1,0 +1,511 @@
+{
+  "phase": "8_corrected_uniform_estimator",
+  "status": "complete",
+  "created_at": "2026-11-30T08:57:46.940133-03:00",
+  "purpose": "Corrige quatro problemas levantados na revisao: estimador nao uniforme, ausencia de intervalos, ausencia de contrastes posteriores, e decomposicao sem incerteza. Acrescenta auditoria pre-declarada da coorte externa. Tudo ajustado em Stan; nenhum numero do amostrador proprio.",
+  "estimator": "S computed on EVERY posterior draw as 100*sigma_u^2/(sigma_u^2+(sigma_e*sqrt(nu/(nu-2)))^2); posterior mean, median and 95% interval reported. Plug-in ratios of posterior means are NOT used anywhere.",
+  "external_data_audit": {
+    "criterion": "CK declining by more than 50% from post-match to 24 h, which contradicts established post-match CK kinetics (peak near 24 h, half-life about 1.5 days)",
+    "criterion_declared_before_refitting": true,
+    "athletes_excluded": [
+      "S06",
+      "S20"
+    ],
+    "trajectories": {
+      "S06": [
+        466.9,
+        897.01,
+        91.9
+      ],
+      "S20": [
+        421.5,
+        797.91,
+        46.1
+      ]
+    },
+    "note": "The same implausibility was documented in an earlier audit of this public dataset by the present authors and was not carried forward into the first version of this analysis."
+  },
+  "cohorts": {
+    "own_muscle": {
+      "n": 18,
+      "markers": [
+        "CK",
+        "LDH"
+      ],
+      "diagnostics": {
+        "divergences": 0,
+        "max_rhat": 1.0018956745696554,
+        "min_ess": 3331.962932925409,
+        "meets_frozen_criteria": true
+      },
+      "share_pct": {
+        "CK": {
+          "mean": 80.54547821164714,
+          "median": 81.66226920248172,
+          "q025": 62.45216020335575,
+          "q975": 92.10099281360276
+        },
+        "LDH": {
+          "mean": 24.127483889810296,
+          "median": 22.7207430018902,
+          "q025": 0.8280721720514643,
+          "q975": 56.96776897303997
+        }
+      },
+      "scales": {
+        "CK": {
+          "between": {
+            "mean": 0.478924402224375,
+            "median": 0.46725232,
+            "q025": 0.3342905815,
+            "q975": 0.6855227627499998
+          },
+          "residual": {
+            "mean": 0.174982761191875,
+            "median": 0.17214751,
+            "q025": 0.1293886805,
+            "q975": 0.23585131499999998
+          }
+        },
+        "LDH": {
+          "between": {
+            "mean": 0.08163685810605813,
+            "median": 0.08104959249999999,
+            "q025": 0.016350381925,
+            "q975": 0.15059231199999998
+          },
+          "residual": {
+            "mean": 0.1184042054553125,
+            "median": 0.116842005,
+            "q025": 0.0859577312,
+            "q975": 0.15867599
+          }
+        }
+      }
+    },
+    "external_muscle": {
+      "n": 22,
+      "markers": [
+        "CK",
+        "LDH"
+      ],
+      "diagnostics": {
+        "divergences": 0,
+        "max_rhat": 1.002521809559106,
+        "min_ess": 2224.5747789200177,
+        "meets_frozen_criteria": true
+      },
+      "share_pct": {
+        "CK": {
+          "mean": 72.07170907915652,
+          "median": 73.41342256864786,
+          "q025": 47.96817099309784,
+          "q975": 88.29425307154783
+        },
+        "LDH": {
+          "mean": 91.17313744532574,
+          "median": 91.72117281353331,
+          "q025": 82.70182260372663,
+          "q975": 96.43448352781402
+        }
+      },
+      "scales": {
+        "CK": {
+          "between": {
+            "mean": 0.24641884029831249,
+            "median": 0.24140435999999998,
+            "q025": 0.17100293924999999,
+            "q975": 0.35169492524999996
+          },
+          "residual": {
+            "mean": 0.11509834325687501,
+            "median": 0.11263228,
+            "q025": 0.0833008185,
+            "q975": 0.15995278775
+          }
+        },
+        "LDH": {
+          "between": {
+            "mean": 0.16618847309825,
+            "median": 0.162117235,
+            "q025": 0.12051353075,
+            "q975": 0.23528090025
+          },
+          "residual": {
+            "mean": 0.0383199640689375,
+            "median": 0.0378519495,
+            "q025": 0.0294393544,
+            "q975": 0.049710355025
+          }
+        }
+      }
+    },
+    "external_muscle_audited": {
+      "n": 20,
+      "markers": [
+        "CK",
+        "LDH"
+      ],
+      "diagnostics": {
+        "divergences": 0,
+        "max_rhat": 1.002128263594796,
+        "min_ess": 3295.392199993806,
+        "meets_frozen_criteria": true
+      },
+      "share_pct": {
+        "CK": {
+          "mean": 78.75194088953896,
+          "median": 79.76176900294996,
+          "q025": 60.403163081571556,
+          "q975": 91.20722887521872
+        },
+        "LDH": {
+          "mean": 88.92587108519464,
+          "median": 89.65907952272457,
+          "q025": 78.18014494705832,
+          "q975": 95.66200073860637
+        }
+      },
+      "scales": {
+        "CK": {
+          "between": {
+            "mean": 0.231877864201875,
+            "median": 0.22624588499999998,
+            "q025": 0.161449039,
+            "q975": 0.33290094625
+          },
+          "residual": {
+            "mean": 0.0897224086600625,
+            "median": 0.0884921185,
+            "q025": 0.06736761135000001,
+            "q975": 0.1190037765
+          }
+        },
+        "LDH": {
+          "between": {
+            "mean": 0.15067974130256248,
+            "median": 0.14690386500000002,
+            "q025": 0.10654178824999999,
+            "q975": 0.2158127885
+          },
+          "residual": {
+            "mean": 0.0392880681110625,
+            "median": 0.038748754499999996,
+            "q025": 0.0297829555,
+            "q975": 0.05199775512499999
+          }
+        }
+      }
+    },
+    "own_neuroendocrine": {
+      "n": 18,
+      "markers": [
+        "Testosterone",
+        "Cortisol"
+      ],
+      "diagnostics": {
+        "divergences": 0,
+        "max_rhat": 1.0025658308935737,
+        "min_ess": 2928.6545277142154,
+        "meets_frozen_criteria": true
+      },
+      "share_pct": {
+        "Testosterone": {
+          "mean": 70.58005488449305,
+          "median": 71.64108438278714,
+          "q025": 47.90024974533403,
+          "q975": 87.2283302690838
+        },
+        "Cortisol": {
+          "mean": 44.29043416268489,
+          "median": 45.31712195794914,
+          "q025": 7.516899180051173,
+          "q975": 73.24144972951632
+        }
+      },
+      "scales": {
+        "Testosterone": {
+          "between": {
+            "mean": 0.4137123506125,
+            "median": 0.40485926,
+            "q025": 0.27827047925,
+            "q975": 0.6045518052499997
+          },
+          "residual": {
+            "mean": 0.20013689294125,
+            "median": 0.197331155,
+            "q025": 0.14765858725,
+            "q975": 0.26814044099999995
+          }
+        },
+        "Cortisol": {
+          "between": {
+            "mean": 0.34860884690737437,
+            "median": 0.345981955,
+            "q025": 0.13600507125,
+            "q975": 0.56251091725
+          },
+          "residual": {
+            "mean": 0.30158223706312504,
+            "median": 0.29571462000000004,
+            "q025": 0.220756104,
+            "q975": 0.4156031085
+          }
+        }
+      }
+    },
+    "external_neuroendocrine": {
+      "n": 22,
+      "markers": [
+        "Testosterone",
+        "Cortisol"
+      ],
+      "diagnostics": {
+        "divergences": 0,
+        "max_rhat": 1.0014562268746867,
+        "min_ess": 2948.946465799176,
+        "meets_frozen_criteria": true
+      },
+      "share_pct": {
+        "Testosterone": {
+          "mean": 84.89232632584715,
+          "median": 85.74964912408703,
+          "q025": 71.4067249578384,
+          "q975": 93.80709270481687
+        },
+        "Cortisol": {
+          "mean": 80.84880347008317,
+          "median": 81.75844882985893,
+          "q025": 64.56937893397858,
+          "q975": 91.84035640942444
+        }
+      },
+      "scales": {
+        "Testosterone": {
+          "between": {
+            "mean": 0.1482541937681875,
+            "median": 0.14488173999999998,
+            "q025": 0.10591988675000001,
+            "q975": 0.2098958375
+          },
+          "residual": {
+            "mean": 0.046510566660562504,
+            "median": 0.046010511500000004,
+            "q025": 0.03494616055,
+            "q975": 0.06170701907499999
+          }
+        },
+        "Cortisol": {
+          "between": {
+            "mean": 0.0956966461230625,
+            "median": 0.09349929200000001,
+            "q025": 0.068623782925,
+            "q975": 0.13646799775
+          },
+          "residual": {
+            "mean": 0.0347818175310625,
+            "median": 0.0343061125,
+            "q025": 0.025954955825,
+            "q975": 0.046228512925
+          }
+        }
+      }
+    }
+  },
+  "cross_cohort_contrasts": {
+    "CK_own_vs_external_muscle": {
+      "difference_pp": {
+        "mean": -8.473769132490638,
+        "median": -8.227135021449932,
+        "q025": -35.603879323027094,
+        "q975": 16.03520156297512
+      },
+      "prob_external_exceeds_own": 0.251375
+    },
+    "CK_own_vs_external_muscle_audited": {
+      "difference_pp": {
+        "mean": -1.7935373221081723,
+        "median": -1.7581633433883965,
+        "q025": -23.755330849233157,
+        "q975": 19.91145871062287
+      },
+      "prob_external_exceeds_own": 0.4315
+    },
+    "LDH_own_vs_external_muscle": {
+      "difference_pp": {
+        "mean": 67.04565355551544,
+        "median": 68.43753198798225,
+        "q025": 33.256965455253265,
+        "q975": 91.74297844046086
+      },
+      "prob_external_exceeds_own": 0.999875
+    },
+    "LDH_own_vs_external_muscle_audited": {
+      "difference_pp": {
+        "mean": 64.79838719538432,
+        "median": 66.35002430048368,
+        "q025": 31.186866629665406,
+        "q975": 90.14663773541642
+      },
+      "prob_external_exceeds_own": 1.0
+    },
+    "Testosterone_own_vs_external": {
+      "difference_pp": {
+        "mean": 14.312271441354117,
+        "median": 13.649302397723062,
+        "q025": -6.81564849194802,
+        "q975": 39.1474239097694
+      },
+      "prob_external_exceeds_own": 0.9015625
+    },
+    "Cortisol_own_vs_external": {
+      "difference_pp": {
+        "mean": 36.55836930739827,
+        "median": 35.696829566686276,
+        "q025": 3.394841690704135,
+        "q975": 74.58953587232831
+      },
+      "prob_external_exceeds_own": 0.984125
+    }
+  },
+  "within_cohort_marker_contrasts": {
+    "own_muscle": {
+      "prob_CK_exceeds_LDH": 0.999625,
+      "difference_pp": {
+        "mean": 56.417994321836844,
+        "median": 57.65432455006992,
+        "q025": 23.51781442116993,
+        "q975": 82.83635591751887
+      }
+    },
+    "external_muscle": {
+      "prob_CK_exceeds_LDH": 0.014375,
+      "difference_pp": {
+        "mean": -19.101428366169237,
+        "median": -17.900642301953255,
+        "q025": -43.565694363363306,
+        "q975": -1.6184242053566318
+      }
+    },
+    "external_muscle_audited": {
+      "prob_CK_exceeds_LDH": 0.1014375,
+      "difference_pp": {
+        "mean": -10.173930195655657,
+        "median": -9.466033771344563,
+        "q025": -29.174811825656125,
+        "q975": 5.249985544090885
+      }
+    }
+  },
+  "decomposition_with_uncertainty": {
+    "CK": {
+      "between_scale_ratio": {
+        "mean": 0.5005290407931696,
+        "median": 0.4847077803168911,
+        "q025": 0.2910519737051867,
+        "q975": 0.8021461453327251
+      },
+      "residual_scale_ratio": {
+        "mean": 0.5249311570622014,
+        "median": 0.5132622510577116,
+        "q025": 0.34061821541044407,
+        "q975": 0.7749353896326919
+      },
+      "logit_change_total": {
+        "mean": -0.11815416990371912,
+        "median": -0.11850794273305065,
+        "q025": -1.4669514563657187,
+        "q975": 1.2294234496259362
+      },
+      "logit_change_from_between": {
+        "mean": -1.4516278396292632,
+        "median": -1.448418168899455,
+        "q025": -2.468506852920801,
+        "q975": -0.4409289243767308
+      },
+      "logit_change_from_residual": {
+        "mean": 1.3334736697255443,
+        "median": 1.333936707648386,
+        "q025": 0.5099512448758117,
+        "q975": 2.15398606534532
+      },
+      "fraction_of_change_from_between_component": {
+        "mean": 0.5395471716752537,
+        "median": 1.7246629783178071,
+        "q025": -28.719064646631438,
+        "q975": 31.802793407983888
+      },
+      "prob_between_scale_increased": 0.0029375
+    },
+    "LDH": {
+      "between_scale_ratio": {
+        "mean": 3.2279727066295747,
+        "median": 1.860072635306817,
+        "q025": 0.8922112319868319,
+        "q975": 9.438392826514162
+      },
+      "residual_scale_ratio": {
+        "mean": 0.34010032653157557,
+        "median": 0.33187918068641986,
+        "q025": 0.2209954967204175,
+        "q975": 0.5058483826894218
+      },
+      "logit_change_total": {
+        "mean": 3.6420706827446256,
+        "median": 3.4340302479240936,
+        "q025": 1.6421802048182825,
+        "q975": 7.010571443776013
+      },
+      "logit_change_from_between": {
+        "mean": 1.4398707402177602,
+        "median": 1.2412310763770078,
+        "q025": -0.22810473599125414,
+        "q975": 4.489571181029156
+      },
+      "logit_change_from_residual": {
+        "mean": 2.202199942526865,
+        "median": 2.2059685828042905,
+        "q025": 1.3630365872098185,
+        "q975": 3.019225909812227
+      },
+      "fraction_of_change_from_between_component": {
+        "mean": 0.3373116436607338,
+        "median": 0.36470977471881405,
+        "q025": -0.11979851831315401,
+        "q975": 0.6562339252971954
+      },
+      "prob_between_scale_increased": 0.947875
+    },
+    "Testosterone": {
+      "between_scale_ratio": {
+        "mean": 0.3722375595192166,
+        "median": 0.3584980811759988,
+        "q025": 0.21821201949448127,
+        "q975": 0.6080585580714083
+      },
+      "residual_scale_ratio": {
+        "mean": 0.2378871113997987,
+        "median": 0.23299128464086422,
+        "q025": 0.15370879584607902,
+        "q975": 0.35029388077604123
+      },
+      "prob_between_scale_increased": 0.000125
+    },
+    "Cortisol": {
+      "between_scale_ratio": {
+        "mean": 0.3527881235474793,
+        "median": 0.2733032516277982,
+        "q025": 0.15037707518520113,
+        "q975": 0.7472739802235903
+      },
+      "residual_scale_ratio": {
+        "mean": 0.11839244587543993,
+        "median": 0.11594319799121335,
+        "q025": 0.07503270574056486,
+        "q975": 0.17645248856502374
+      },
+      "prob_between_scale_increased": 0.015625
+    }
+  },
+  "elapsed_seconds": 64.09621906280518
+}

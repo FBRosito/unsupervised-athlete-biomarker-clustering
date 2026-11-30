@@ -1,0 +1,209 @@
+{
+  "phase": "2_simple_comparators",
+  "data_scope": {
+    "recruited": 22,
+    "complete_longitudinal": 18,
+    "completely_missing": 4,
+    "times": [
+      "Pre",
+      "Pos",
+      "24h"
+    ]
+  },
+  "method": {
+    "robust_z": "(x - median(reference))/(1.4826*MAD(reference))",
+    "reference": "same biomarker and time; other 17 athletes for LOO",
+    "panel_magnitude": "RMS of signed robust z scores within panel",
+    "classification": "none; no new alert threshold",
+    "interpretation": "relative atypicality within cohort, not clinical normality"
+  },
+  "zero_mad_reference_counts": {
+    "CK": [
+      0,
+      0,
+      0
+    ],
+    "LDH": [
+      0,
+      0,
+      0
+    ],
+    "Cortisol": [
+      0,
+      0,
+      0
+    ],
+    "Testosterona": [
+      0,
+      0,
+      0
+    ]
+  },
+  "robust_z_by_marker": {
+    "CK": {
+      "n": 54,
+      "min": -1.733652030217186,
+      "q25": -0.6195133280433879,
+      "median": 0.0,
+      "q75": 0.7242746012474868,
+      "max": 2.791642310055908,
+      "mean": 0.08203647832225194,
+      "sd": 1.0701784421117089
+    },
+    "LDH": {
+      "n": 54,
+      "min": -2.697963037906381,
+      "q25": -0.5591173400924407,
+      "median": 0.0,
+      "q75": 0.9358559287737759,
+      "max": 1.6862268986914881,
+      "mean": 0.05328717258948797,
+      "sd": 0.9991397415326435
+    },
+    "Cortisol": {
+      "n": 54,
+      "min": -3.4868411191655584,
+      "q25": -0.38547391393488295,
+      "median": 0.00010648940737559374,
+      "q75": 1.1919083283901475,
+      "max": 3.803635104810935,
+      "mean": 0.24380410795943547,
+      "sd": 1.2999833545124548
+    },
+    "Testosterona": {
+      "n": 54,
+      "min": -2.232287225884184,
+      "q25": -0.5170003896525075,
+      "median": 2.6458586722454512e-05,
+      "q75": 0.7831395438868775,
+      "max": 4.789476050844771,
+      "mean": 0.18024161263939595,
+      "sd": 1.2348318690331097
+    }
+  },
+  "panel_athlete_time": {
+    "muscle_rms": {
+      "n": 54,
+      "min": 0.09606262898837145,
+      "q25": 0.6076697358232146,
+      "median": 0.851398516805584,
+      "q75": 1.0701956805359738,
+      "max": 2.071228870654045,
+      "mean": 0.8941508230961112,
+      "sd": 0.5119232214128768
+    },
+    "neuro_rms": {
+      "n": 54,
+      "min": 0.09649004833713347,
+      "q25": 0.4124099412232831,
+      "median": 0.8525164523647779,
+      "q75": 1.3600238541064256,
+      "max": 3.6967472914465493,
+      "mean": 1.0235756589658376,
+      "sd": 0.7659889203547029
+    }
+  },
+  "panel_athlete_max": {
+    "muscle_rms": {
+      "n": 18,
+      "min": 0.6677377470069462,
+      "q25": 0.8811364064099485,
+      "median": 1.2430919585786495,
+      "q75": 1.669082438358594,
+      "max": 2.071228870654045,
+      "mean": 1.302562891082674,
+      "sd": 0.48609931779648974
+    },
+    "neuro_rms": {
+      "n": 18,
+      "min": 0.3371689472551236,
+      "q25": 1.2108891061501867,
+      "median": 1.4277009636315334,
+      "q75": 1.6252046689985322,
+      "max": 3.6967472914465493,
+      "mean": 1.5613229634367176,
+      "sd": 0.8197407153554808
+    },
+    "muscle_peak_time_counts": {
+      "Pre": 8,
+      "Pos": 4,
+      "24h": 6
+    },
+    "neuro_peak_time_counts": {
+      "Pre": 6,
+      "Pos": 6,
+      "24h": 6
+    }
+  },
+  "ck_ldh_concordance": {
+    "signed_z_spearman": {
+      "rho": 0.23695246100097783
+    },
+    "absolute_z_spearman": {
+      "rho": 0.10129429497510194
+    },
+    "sign_counts_by_time": {
+      "Pre": {
+        "both_positive": 6,
+        "both_negative": 6,
+        "discordant": 6
+      },
+      "Pos": {
+        "both_positive": 3,
+        "both_negative": 3,
+        "discordant": 10
+      },
+      "24h": {
+        "both_positive": 5,
+        "both_negative": 5,
+        "discordant": 6
+      }
+    }
+  },
+  "rank_comparisons": {
+    "old_ck_vs_robust_positive_ck": {
+      "rho": 0.9060863765834801
+    },
+    "robust_absolute_ck_vs_muscle": {
+      "rho": 0.7378740970072238
+    },
+    "muscle_vs_neuro": {
+      "rho": 0.07533539731682146
+    }
+  },
+  "loo_vs_full_reference": {
+    "muscle_athlete_time": {
+      "spearman": {
+        "rho": 0.9916904898036972
+      },
+      "absolute_difference_median": 0.06384259611768472,
+      "absolute_difference_max": 0.21701978982637726
+    },
+    "neuro_athlete_time": {
+      "spearman": {
+        "rho": 0.9927577663426719
+      },
+      "absolute_difference_median": 0.06663075874947594,
+      "absolute_difference_max": 0.49818847368480457
+    },
+    "muscle_athlete_max": {
+      "spearman": {
+        "rho": 0.9731682146542827
+      },
+      "absolute_difference_median": 0.07390358367564243,
+      "absolute_difference_max": 0.21701978982637726
+    },
+    "neuro_athlete_max": {
+      "spearman": {
+        "rho": 0.9587203302373581
+      },
+      "absolute_difference_median": 0.15553788566844318,
+      "absolute_difference_max": 0.49818847368480457
+    }
+  },
+  "notes": [
+    "Four athletes with all biomarker-times absent are excluded and receive no imputed score.",
+    "No individual identifiers or scores are saved.",
+    "Correlations are descriptive; no inferential p-values are reported because athlete-time observations are repeated measures."
+  ]
+}

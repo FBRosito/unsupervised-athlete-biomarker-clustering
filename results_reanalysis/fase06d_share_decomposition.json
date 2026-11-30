@@ -1,0 +1,56 @@
+{
+  "phase": "6D_why_shares_differ_between_cohorts",
+  "status": "complete",
+  "created_at": "2026-11-29T19:23:19.713181-03:00",
+  "question": "The external cohort shows a high between-athlete share for every marker. Is that because elite athletes differ more from one another, or because their within-athlete residual variability is smaller?",
+  "answer": "Driven by smaller within-athlete residual variability, not by larger between-athlete differences. The external residual scale is smaller for all four markers (ratios 0.11 to 0.66), while the external intercept scale is also smaller for three of four (ratios 0.28 to 0.51; LDH is the exception at 2.02). Because the residual shrinks proportionally more than the intercept, the ratio rises even where absolute between-athlete variability is lower.",
+  "by_marker": {
+    "CK": {
+      "residual_scale_own": 0.17498362142925,
+      "residual_scale_external": 0.1151210637943125,
+      "residual_ratio_ext_over_own": 0.6578962239666452,
+      "intercept_scale_own": 0.481346796579375,
+      "intercept_scale_external": 0.247154306685625,
+      "intercept_ratio_ext_over_own": 0.5134641145261445,
+      "between_share_own_pct": 80.7,
+      "between_share_external_pct": 72.2
+    },
+    "LDH": {
+      "residual_scale_own": 0.1181678997645,
+      "residual_scale_external": 0.03828655893050001,
+      "residual_ratio_ext_over_own": 0.3240013489856579,
+      "intercept_scale_own": 0.08213304350132564,
+      "intercept_scale_external": 0.16608205420949998,
+      "intercept_ratio_ext_over_own": 2.022110068365108,
+      "between_share_own_pct": 24.9,
+      "between_share_external_pct": 91.2
+    },
+    "Testosterone": {
+      "residual_scale_own": 0.20073034038,
+      "residual_scale_external": 0.0465458055574375,
+      "residual_ratio_ext_over_own": 0.2318822628872259,
+      "intercept_scale_own": 0.413214599521875,
+      "intercept_scale_external": 0.1473823055388125,
+      "intercept_ratio_ext_over_own": 0.3566725515249136,
+      "between_share_own_pct": 70.43142045560138,
+      "between_share_external_pct": 84.76416377681834
+    },
+    "Cortisol": {
+      "residual_scale_own": 0.30250762660375,
+      "residual_scale_external": 0.034618855472749996,
+      "residual_ratio_ext_over_own": 0.1144396121890067,
+      "intercept_scale_own": 0.34468232889109374,
+      "intercept_scale_external": 0.09634498270612502,
+      "intercept_ratio_ext_over_own": 0.27951819583001103,
+      "between_share_own_pct": 43.674462165175434,
+      "between_share_external_pct": 81.21540808991998
+    }
+  },
+  "implication": "The between-athlete variance share is not a transportable property of a biomarker. It depends on how tightly the measurement occasion is standardised: a protocol that suppresses within-athlete noise inflates the share for every marker simultaneously. Shares must therefore not be compared across studies with different sampling protocols, and a published share cannot be imported to justify individualised reference ranges in a different setting.",
+  "most_extreme_case": "Cortisol, whose external residual scale is 0.11 times the own-cohort value. Cortisol is strongly time-of-day dependent and sampling clock time was neither standardised nor recorded in the own cohort, which is the most plausible explanation.",
+  "caveat": "Cohorts differ simultaneously in competitive level, protocol standardisation, country and laboratory assay. These sources cannot be separated with the available data; the standardisation explanation is the most consistent with the pattern but is not proven.",
+  "notes": [
+    "Derived from already-reported posteriors; no new model fitted.",
+    "No individual data involved."
+  ]
+}

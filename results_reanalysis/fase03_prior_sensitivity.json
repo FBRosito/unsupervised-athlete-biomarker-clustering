@@ -1,0 +1,120 @@
+{
+  "phase": "3_prior_sensitivity",
+  "weak_prior": {
+    "covariance": "inverse-Wishart df=5; scale=2*0.5^2*I",
+    "fixed_effects": "Normal(5.5,2.0^2) independently",
+    "chains": 2,
+    "iterations_per_chain": 6000,
+    "burn_in": 1500,
+    "thin": 5,
+    "retained_draws": 1800
+  },
+  "parameters": {
+    "mu_Pre_CK": {
+      "primary_mean": 5.3452359381358425,
+      "weak_prior_mean": 5.35525104535534,
+      "mean_shift": 0.010015107219497388,
+      "absolute_shift_in_primary_posterior_sd": 0.09309770703912078,
+      "weak_q025": 5.124954815186624,
+      "weak_q975": 5.579652135943406
+    },
+    "mu_Pre_LDH": {
+      "primary_mean": 5.389735372553271,
+      "weak_prior_mean": 5.3902584470977,
+      "mean_shift": 0.0005230745444295692,
+      "absolute_shift_in_primary_posterior_sd": 0.006712263693917614,
+      "weak_q025": 5.229604157677334,
+      "weak_q975": 5.5601618257653485
+    },
+    "mu_Pos_CK": {
+      "primary_mean": 6.079329544187537,
+      "weak_prior_mean": 6.084960243191862,
+      "mean_shift": 0.0056306990043246685,
+      "absolute_shift_in_primary_posterior_sd": 0.05318066447623859,
+      "weak_q025": 5.863518128881548,
+      "weak_q975": 6.318561787322608
+    },
+    "mu_Pos_LDH": {
+      "primary_mean": 5.855070393713237,
+      "weak_prior_mean": 5.852991195734307,
+      "mean_shift": -0.0020791979789294146,
+      "absolute_shift_in_primary_posterior_sd": 0.02651974712746457,
+      "weak_q025": 5.6849754182403665,
+      "weak_q975": 6.019241356326581
+    },
+    "mu_24h_CK": {
+      "primary_mean": 5.832735767792915,
+      "weak_prior_mean": 5.83648788959925,
+      "mean_shift": 0.003752121806335218,
+      "absolute_shift_in_primary_posterior_sd": 0.033433109163591636,
+      "weak_q025": 5.587267951581427,
+      "weak_q975": 6.096753859212069
+    },
+    "mu_24h_LDH": {
+      "primary_mean": 5.52056879841163,
+      "weak_prior_mean": 5.517565179498906,
+      "mean_shift": -0.0030036189127242707,
+      "absolute_shift_in_primary_posterior_sd": 0.0378541148269611,
+      "weak_q025": 5.342601941574761,
+      "weak_q975": 5.692915938619676
+    },
+    "sd_random_CK": {
+      "primary_mean": 0.18659035068646765,
+      "weak_prior_mean": 0.2591549487044312,
+      "mean_shift": 0.07256459801796353,
+      "absolute_shift_in_primary_posterior_sd": 1.5429129531967538,
+      "weak_q025": 0.17230058916432953,
+      "weak_q975": 0.3803594313464158
+    },
+    "sd_random_LDH": {
+      "primary_mean": 0.2015370620931749,
+      "weak_prior_mean": 0.25236126368614137,
+      "mean_shift": 0.05082420159296647,
+      "absolute_shift_in_primary_posterior_sd": 1.172890639073489,
+      "weak_q025": 0.17768783997647433,
+      "weak_q975": 0.35606668633141797
+    },
+    "corr_random": {
+      "primary_mean": 0.01589241216757538,
+      "weak_prior_mean": 0.08724927855746523,
+      "mean_shift": 0.07135686638988985,
+      "absolute_shift_in_primary_posterior_sd": 0.23634848230176295,
+      "weak_q025": -0.4116901236472424,
+      "weak_q975": 0.5453015194426574
+    },
+    "sd_resid_CK": {
+      "primary_mean": 0.3572086232208328,
+      "weak_prior_mean": 0.3739331578286329,
+      "mean_shift": 0.0167245346078001,
+      "absolute_shift_in_primary_posterior_sd": 0.35414533340819104,
+      "weak_q025": 0.291166769087069,
+      "weak_q975": 0.47812716962492086
+    },
+    "sd_resid_LDH": {
+      "primary_mean": 0.2229747401170031,
+      "weak_prior_mean": 0.24353262700701214,
+      "mean_shift": 0.020557886890009036,
+      "absolute_shift_in_primary_posterior_sd": 0.6945258317335608,
+      "weak_q025": 0.19242037803688505,
+      "weak_q975": 0.308083398165539
+    },
+    "corr_resid": {
+      "primary_mean": 0.5901916823557082,
+      "weak_prior_mean": 0.5268691210144437,
+      "mean_shift": -0.06332256134126446,
+      "absolute_shift_in_primary_posterior_sd": 0.5608218540266311,
+      "weak_q025": 0.2709825620426836,
+      "weak_q975": 0.7232069563395849
+    }
+  },
+  "overall": {
+    "max_rhat": 1.0007645174214426,
+    "max_absolute_shift_in_primary_posterior_sd": 1.5429129531967538,
+    "median_absolute_shift_in_primary_posterior_sd": 0.16472309467044186,
+    "all_shifts_below_0_5_primary_sd": false
+  },
+  "notes": [
+    "Sensitivity uses the same synthetic dataset as the main fit.",
+    "Prior settings were varied for computational robustness, not to obtain preferred classifications."
+  ]
+}

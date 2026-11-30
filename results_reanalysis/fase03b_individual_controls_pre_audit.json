@@ -1,0 +1,370 @@
+{
+  "phase": "3B_individual_controls_preliminary",
+  "status": "complete",
+  "scenarios": {
+    "concordant": {
+      "injected_delta_log": [
+        0.8,
+        0.6
+      ],
+      "independent_datasets": 8,
+      "injected_athletes_per_dataset": 3,
+      "evaluation_athletes": 18,
+      "bayes": {
+        "auc": {
+          "mean": 0.8527777777777779,
+          "sd": 0.12623289693292156,
+          "min": 0.6444444444444445,
+          "median": 0.8777777777777778,
+          "max": 1.0
+        },
+        "top3_recall": {
+          "mean": 0.625,
+          "sd": 0.2136233148205519,
+          "min": 0.3333333333333333,
+          "median": 0.6666666666666666,
+          "max": 1.0
+        },
+        "residual_rmse_injected": {
+          "mean": 0.20224188209143806,
+          "sd": 0.05803652552126462,
+          "min": 0.11047196025993321,
+          "median": 0.2033543040607078,
+          "max": 0.27593027232624023
+        },
+        "residual_coverage_injected": {
+          "mean": 0.875,
+          "sd": 0.14773421007131973,
+          "min": 0.6666666666666666,
+          "median": 0.9166666666666667,
+          "max": 1.0
+        },
+        "residual_rmse_other": {
+          "mean": 0.16480771560675456,
+          "sd": 0.035385402366506634,
+          "min": 0.11516332092881927,
+          "median": 0.1580514398894677,
+          "max": 0.22425835308500403
+        },
+        "residual_coverage_other": {
+          "mean": 0.9166666666666667,
+          "sd": 0.07968190728895956,
+          "min": 0.7666666666666667,
+          "median": 0.95,
+          "max": 1.0
+        }
+      },
+      "robust": {
+        "auc": {
+          "mean": 0.8416666666666667,
+          "sd": 0.11420301240478749,
+          "min": 0.6888888888888889,
+          "median": 0.8444444444444444,
+          "max": 0.9777777777777777
+        },
+        "top3_recall": {
+          "mean": 0.5833333333333333,
+          "sd": 0.15430334996209188,
+          "min": 0.3333333333333333,
+          "median": 0.6666666666666666,
+          "max": 0.6666666666666666
+        }
+      },
+      "paired_auc_difference_bayes_minus_robust": {
+        "mean": 0.011111111111111127,
+        "sd": 0.046004370622823615,
+        "min": -0.04444444444444451,
+        "median": 0.0222222222222222,
+        "max": 0.0888888888888889
+      },
+      "method_score_spearman": {
+        "mean": 0.7804437564499482,
+        "sd": 0.0616628175024157,
+        "min": 0.651186790505676,
+        "median": 0.7956656346749226,
+        "max": 0.8390092879256965
+      },
+      "diagnostics": {
+        "max_rhat_scores_across_fits": 0.9720349716566549,
+        "fits_score_rhat_below_1_05": 8,
+        "max_rhat_population_params_across_fits": 1.0761210712048637,
+        "fits_population_rhat_below_1_05": 7
+      }
+    },
+    "ck_only": {
+      "injected_delta_log": [
+        0.8,
+        0.0
+      ],
+      "independent_datasets": 8,
+      "injected_athletes_per_dataset": 3,
+      "evaluation_athletes": 18,
+      "bayes": {
+        "auc": {
+          "mean": 0.7527777777777778,
+          "sd": 0.12022172343880336,
+          "min": 0.5555555555555556,
+          "median": 0.7555555555555555,
+          "max": 0.9333333333333333
+        },
+        "top3_recall": {
+          "mean": 0.45833333333333326,
+          "sd": 0.2480079363809483,
+          "min": 0.0,
+          "median": 0.5,
+          "max": 0.6666666666666666
+        },
+        "residual_rmse_injected": {
+          "mean": 0.22283465919822867,
+          "sd": 0.05188286717243891,
+          "min": 0.12234772700888837,
+          "median": 0.22819550195699237,
+          "max": 0.2897381177670459
+        },
+        "residual_coverage_injected": {
+          "mean": 0.8125,
+          "sd": 0.13908716006604674,
+          "min": 0.6666666666666666,
+          "median": 0.8333333333333334,
+          "max": 1.0
+        },
+        "residual_rmse_other": {
+          "mean": 0.18639718128241284,
+          "sd": 0.03553311711843995,
+          "min": 0.13609565366593115,
+          "median": 0.19841366184151157,
+          "max": 0.22450549284128857
+        },
+        "residual_coverage_other": {
+          "mean": 0.8708333333333333,
+          "sd": 0.11046438771106713,
+          "min": 0.6666666666666666,
+          "median": 0.9333333333333333,
+          "max": 0.9666666666666667
+        }
+      },
+      "robust": {
+        "auc": {
+          "mean": 0.7,
+          "sd": 0.15165169412693572,
+          "min": 0.4,
+          "median": 0.7333333333333334,
+          "max": 0.8444444444444444
+        },
+        "top3_recall": {
+          "mean": 0.29166666666666663,
+          "sd": 0.27817432013209337,
+          "min": 0.0,
+          "median": 0.3333333333333333,
+          "max": 0.6666666666666666
+        }
+      },
+      "paired_auc_difference_bayes_minus_robust": {
+        "mean": 0.0527777777777778,
+        "sd": 0.1483299149478295,
+        "min": -0.19999999999999996,
+        "median": 0.05555555555555558,
+        "max": 0.3111111111111111
+      },
+      "method_score_spearman": {
+        "mean": 0.7211042311661506,
+        "sd": 0.12809264396822898,
+        "min": 0.5541795665634675,
+        "median": 0.6790505675954592,
+        "max": 0.9174406604747163
+      },
+      "diagnostics": {
+        "max_rhat_scores_across_fits": 0.972290169134202,
+        "fits_score_rhat_below_1_05": 8,
+        "max_rhat_population_params_across_fits": 1.0230898518537594,
+        "fits_population_rhat_below_1_05": 8
+      }
+    },
+    "discordant": {
+      "injected_delta_log": [
+        0.8,
+        -0.6
+      ],
+      "independent_datasets": 8,
+      "injected_athletes_per_dataset": 3,
+      "evaluation_athletes": 18,
+      "bayes": {
+        "auc": {
+          "mean": 0.9666666666666667,
+          "sd": 0.03359684204526464,
+          "min": 0.9111111111111111,
+          "median": 0.9666666666666667,
+          "max": 1.0
+        },
+        "top3_recall": {
+          "mean": 0.75,
+          "sd": 0.23570226039551587,
+          "min": 0.3333333333333333,
+          "median": 0.6666666666666666,
+          "max": 1.0
+        },
+        "residual_rmse_injected": {
+          "mean": 0.23132556023652784,
+          "sd": 0.06722461845156495,
+          "min": 0.11996609617802062,
+          "median": 0.2334464451630024,
+          "max": 0.32601832544575166
+        },
+        "residual_coverage_injected": {
+          "mean": 0.8333333333333334,
+          "sd": 0.21821789023599236,
+          "min": 0.5,
+          "median": 0.9166666666666667,
+          "max": 1.0
+        },
+        "residual_rmse_other": {
+          "mean": 0.18304530590798312,
+          "sd": 0.040236543182514184,
+          "min": 0.1332507832050923,
+          "median": 0.18855742858913432,
+          "max": 0.2595612833818844
+        },
+        "residual_coverage_other": {
+          "mean": 0.8583333333333334,
+          "sd": 0.12312079498902759,
+          "min": 0.5666666666666667,
+          "median": 0.9,
+          "max": 0.9333333333333333
+        }
+      },
+      "robust": {
+        "auc": {
+          "mean": 0.9138888888888889,
+          "sd": 0.10316849798786601,
+          "min": 0.6888888888888889,
+          "median": 0.9444444444444444,
+          "max": 1.0
+        },
+        "top3_recall": {
+          "mean": 0.625,
+          "sd": 0.33034373632170494,
+          "min": 0.0,
+          "median": 0.6666666666666666,
+          "max": 1.0
+        }
+      },
+      "paired_auc_difference_bayes_minus_robust": {
+        "mean": 0.052777777777777785,
+        "sd": 0.08962984826594525,
+        "min": 0.0,
+        "median": 0.022222222222222254,
+        "max": 0.2666666666666667
+      },
+      "method_score_spearman": {
+        "mean": 0.8418472652218782,
+        "sd": 0.09679644039360176,
+        "min": 0.6945304437564499,
+        "median": 0.8813209494324045,
+        "max": 0.933952528379773
+      },
+      "diagnostics": {
+        "max_rhat_scores_across_fits": 0.972025618067656,
+        "fits_score_rhat_below_1_05": 8,
+        "max_rhat_population_params_across_fits": 1.163357432959065,
+        "fits_population_rhat_below_1_05": 6
+      }
+    },
+    "misspecified": {
+      "injected_delta_log": [
+        0.8,
+        0.6
+      ],
+      "independent_datasets": 8,
+      "injected_athletes_per_dataset": 3,
+      "evaluation_athletes": 18,
+      "bayes": {
+        "auc": {
+          "mean": 0.6111111111111112,
+          "sd": 0.17007105061560474,
+          "min": 0.3111111111111111,
+          "median": 0.6444444444444445,
+          "max": 0.8888888888888888
+        },
+        "top3_recall": {
+          "mean": 0.20833333333333331,
+          "sd": 0.2480079363809483,
+          "min": 0.0,
+          "median": 0.16666666666666666,
+          "max": 0.6666666666666666
+        },
+        "residual_rmse_injected": {
+          "mean": 0.27285630376449055,
+          "sd": 0.09073898940390981,
+          "min": 0.1708939673843005,
+          "median": 0.2611955465694319,
+          "max": 0.44107253497516874
+        },
+        "residual_coverage_injected": {
+          "mean": 0.8333333333333333,
+          "sd": 0.1543033499620919,
+          "min": 0.6666666666666666,
+          "median": 0.8333333333333334,
+          "max": 1.0
+        },
+        "residual_rmse_other": {
+          "mean": 0.2304326601214709,
+          "sd": 0.042268243286233395,
+          "min": 0.18686324357945427,
+          "median": 0.22220278975456254,
+          "max": 0.32030686216216653
+        },
+        "residual_coverage_other": {
+          "mean": 0.8958333333333334,
+          "sd": 0.054736018726536405,
+          "min": 0.8,
+          "median": 0.9,
+          "max": 0.9666666666666667
+        }
+      },
+      "robust": {
+        "auc": {
+          "mean": 0.6027777777777779,
+          "sd": 0.18341748910243533,
+          "min": 0.35555555555555557,
+          "median": 0.5444444444444445,
+          "max": 0.9333333333333333
+        },
+        "top3_recall": {
+          "mean": 0.25,
+          "sd": 0.2357022603955158,
+          "min": 0.0,
+          "median": 0.3333333333333333,
+          "max": 0.6666666666666666
+        }
+      },
+      "paired_auc_difference_bayes_minus_robust": {
+        "mean": 0.008333333333333331,
+        "sd": 0.13487861156946465,
+        "min": -0.24444444444444446,
+        "median": -0.0111111111111111,
+        "max": 0.1777777777777778
+      },
+      "method_score_spearman": {
+        "mean": 0.650670794633643,
+        "sd": 0.2575475945753315,
+        "min": 0.2549019607843137,
+        "median": 0.6635706914344686,
+        "max": 0.9360165118679051
+      },
+      "diagnostics": {
+        "max_rhat_scores_across_fits": 0.9726060488816539,
+        "fits_score_rhat_below_1_05": 8,
+        "max_rhat_population_params_across_fits": 1.102689561439859,
+        "fits_population_rhat_below_1_05": 7
+      }
+    }
+  },
+  "notes": [
+    "Eight datasets per scenario; preliminary, not a precise comparative benchmark.",
+    "Bayesian score is posterior mean residual Mahalanobis magnitude at 24h.",
+    "Robust score is leave-one-out median/MAD RMS at 24h.",
+    "Residual recovery targets total latent residual, including noise and injected deviation.",
+    "No alert threshold or clinical classification used.",
+    "Synthetic data only."
+  ]
+}

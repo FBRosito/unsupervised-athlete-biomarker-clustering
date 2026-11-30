@@ -1,0 +1,4 @@
+# executaveis compilados pelo CmdStan: especificos da plataforma, nao versionar
+*
+!*.stan
+!.gitignore
